@@ -2,6 +2,16 @@
 
 For Bambu Lab LED Lamp Kit 001 (MH001). Version 0.6.0. **Not yet printed.**
 
+![mecha lamp](images/view_iso.png)
+
+## Views
+
+| Side | Front |
+|---|---|
+| ![side](images/view_side.png) | ![front](images/view_front.png) |
+| **Top** | **Rear** |
+| ![top](images/view_top.png) | ![rear](images/view_rear.png) |
+
 ## Mounts
 
 | Desk stand | Desk clamp |
@@ -127,3 +137,17 @@ PETG, 0.4 nozzle, 0.2 layers, no supports. 4 walls on structural parts. `disc` a
   Extensions belong on the clamp or wall, and add load to the first joint.
 
 OpenSCAD view: set `mount` and `shade` in the Customizer.
+
+## Files and dependencies
+
+| Path | What |
+|---|---|
+| `mecha_lamp.scad` | the whole model; `part` picks one piece, `mount` and `shade` set the assembly view |
+| `view_shades.scad`, `view_shade_comb.scad`, `view_wall_mount.scad` | ready made views |
+| `stl/` | exported parts |
+
+Needs, in a `libraries` folder two levels up (`../../libraries/`):
+`OpenSCAD_scifi` and `OpenSCAD_threads` (local libraries, not published
+yet, so the `.scad` files will not build without them; the STLs are ready to print), plus
+[BOSL2](https://github.com/BelfrySCAD/BOSL2) on the OpenSCAD library path
+(`OpenSCAD_threads` also needs `parametric-knob-maker`).
